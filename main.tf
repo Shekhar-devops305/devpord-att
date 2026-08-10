@@ -28,6 +28,12 @@ module "vm" {
 
 }
 
+module "nsg" {
+  source = "../child_module/azurerm_nsg"
+  nsg    = var.nsg
+
+}
+
 module "pip" {
   source      = "../child_module/azure_beation"
   pip_bastion = var.pip_bastion
